@@ -1,0 +1,1 @@
+1. The user visits the application for the first time. He/she is asked to select directories for the media. From those directories media is discovered recursively. This feedback of asking directories is done only when the list of directories are empty. After that it becomes the part of user preferences.
